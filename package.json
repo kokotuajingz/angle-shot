@@ -1,0 +1,19 @@
+{
+  "name": "angle-shot",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "export:offline": "node scripts/export-offline.mjs",
+    "prepare:pages": "node scripts/prepare-pages.mjs",
+    "playtest": "npm test && npm run build && npm run export:offline"
+  },
+  "devDependencies": {
+    "typescript": "https://registry.npmjs.org/typescript/-/typescript-5.7.3.tgz",
+    "vite": "https://registry.npmjs.org/vite/-/vite-8.4.2.tgz"
+  }
+}
