@@ -2,6 +2,8 @@
 
 A paper plane angle game by **KOKO — MathEd32 KU**. Estimate the counterclockwise turn from the dashed reference ray to the active crystal. Set the angle and press **Launch**.
 
+Play online: https://kokotuajingz.github.io/angle-shot/
+
 ## Play the campaign
 
 Open `ANGLE_SHOT.html` directly in desktop Chrome or Safari. From **Play**, start at the first island in **Meadow of Light**. One star unlocks the next island. Completed islands can be replayed, and the map displays the best stars earned out of 90. Your unlocks, best scores and best stars are saved when the browser allows local storage.
@@ -53,8 +55,8 @@ The repository is named `angle-shot` and the Vite base is `/angle-shot/`. Its Pa
 
 To update the game:
 
-1. Edit the Vite/TypeScript source and run `npm ci && npm run playtest && npm run prepare:pages` locally.
-2. Commit the changed source and regenerated `ANGLE_SHOT.html`, then push `main` to the `angle-shot` repository.
+1. Clone `https://github.com/kokotuajingz/angle-shot.git` on a computer with GitHub access, then edit the Vite/TypeScript source and run `npm ci && npm run playtest && npm run prepare:pages` locally.
+2. Commit the changed source and regenerated `ANGLE_SHOT.html`, then push `main` to that repository. If editing this original development workspace, first synchronize it with the published repository; its separate `ANGLE_HISTORY` checkpoint is not the remote commit history.
 3. Watch **Actions → Build and deploy Angle Shot** for a successful build and deploy. Open the Pages URL from the deployment and verify the game, asset loading and progress after reload.
 
 The `github-pages/` directory is a local upload-ready copy, ignored by Git because the workflow builds it from source. Do not commit `dist/` or `github-pages/`. The offline HTML remains separately usable through `file://`. Website LocalStorage belongs to the GitHub Pages origin and does not import offline progress.
